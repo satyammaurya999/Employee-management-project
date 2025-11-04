@@ -1,0 +1,15 @@
+@import "tailwindcss";
+body {
+  background-color:#1111
+}
+
+/* Hide scrollbar for Chrome, Safari */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE, Edge */
+  scrollbar-width: none;     /* Firefox */
+}
